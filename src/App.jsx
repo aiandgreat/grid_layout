@@ -5,10 +5,10 @@ import './App.css'
 
 
 function TopBoxes(props) {
-  return <div className="box-top pink">{props.name}</div>;
+  return <div className="header-container2-content">{props.name}</div>;
 }
 function BottomBoxes(props) {
-  return <div className="box small-center peach">{props.text}</div>;
+  return <div className="footer-container2">{props.text}</div>;
 }
 
 function App() {
@@ -18,8 +18,8 @@ function App() {
         <div class="header">
             <div class="header-container"></div>
             <div class="header-container2">
-              <div class="header-container2-content">Aian Jae</div>
-              <div class="header-container2-content">Garcia</div>
+              <TopBoxes name="Aian Jae" />
+              <TopBoxes name="Garcia" />
             </div>
             <div class="header-container"></div>
         </div>
@@ -34,8 +34,8 @@ function App() {
 
         <div class="footer">
             <div class="footer-container1"></div>
-            <div class="footer-container2">C-PEITEL3</div>
-            <div class="footer-container2">IT3A</div>
+            <BottomBoxes text="C-PEITEL3" />
+            <BottomBoxes text="IT3A" />
             <div class="footer-container1"></div>
         </div>
     </div>
